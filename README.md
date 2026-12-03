@@ -1,5 +1,7 @@
 # ShuShiPS — Trợ lý Văn phòng & Tham mưu Toàn diện
 
+**Tác giả:** Đinh Trung Kiên  
+**Đơn vị:** Phòng Cảnh sát PCCC&CNCH  
 
 Kho lưu trữ này chỉ phục vụ phát hành bộ cài đặt chính thức (`.exe`) và kênh **Cập nhật tự động trực tuyến (Online Update API)** cho phần mềm **ShuShiPS** (mã nguồn phần mềm được bảo mật riêng).
 
